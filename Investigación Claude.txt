@@ -1,0 +1,142 @@
+Investigación Claude:
+1. Como se manejan las dotaciones
+
+Necesito realizar una investigación técnica sobre la gestión actual de dotaciones en el ERP de la empresa.
+
+Según una exploración inicial, el proceso podría estar relacionado con el módulo de Inventario.
+
+Quiero que investigues:
+
+1. Qué módulos estándar y personalizados están involucrados.
+2. Cómo están representados los productos de dotación.
+3. Qué modelos se utilizan para registrar las entregas.
+4. Cómo se relacionan los movimientos de inventario con los empleados.
+5. Qué campos almacenan la información de las entregas.
+6. Qué vistas permiten consultar estos registros.
+7. Si existe alguna lógica personalizada relacionada con periodicidad, asignaciones o historial.
+8. Qué funcionalidades ya existen y cuáles parecen faltar.
+
+Distingue claramente entre funcionalidades estándar de Odoo y desarrollos propios de la empresa.
+
+Identifica los archivos y modelos relevantes.
+
+No realices modificaciones en el código. Necesito un diagnóstico del funcionamiento actual.
+
+2. Analizar si falta un modulo independiente
+
+
+Con base en la investigación realizada sobre la gestión actual de dotaciones, necesito evaluar las alternativas de desarrollo.
+
+Compara tres opciones:
+
+1. Utilizar la configuración actual de Inventario.
+2. Extender los módulos existentes de Inventario y Empleados.
+3. Crear un módulo independiente de gestión de dotaciones que se integre con los módulos existentes.
+
+Para cada alternativa analiza:
+
+- Funcionalidades que permitiría implementar.
+- Modelos existentes que podrían reutilizarse.
+- Nuevos modelos que serían necesarios.
+- Dependencias entre módulos.
+- Complejidad de implementación.
+- Mantenimiento futuro.
+- Riesgos de duplicación de información.
+- Impacto en los procesos actuales.
+
+No propongas una solución definitiva si todavía faltan requerimientos de Recursos Humanos.
+
+Entrega una recomendación preliminar indicando qué información hace falta para tomar la decisión.
+
+Investigar la documentación de odoo 19:
+
+Quiero estudiar la arquitectura técnica de Odoo 19 con énfasis en el desarrollo de módulos personalizados.
+
+Explícame utilizando ejemplos del código de este proyecto:
+
+1. Estructura de un módulo Odoo.
+2. Manifest y dependencias.
+3. Modelos y campos.
+4. Relaciones entre modelos.
+5. ORM y métodos.
+6. Herencia de modelos.
+7. Vistas XML y herencia de vistas.
+8. Acciones y menús.
+9. Access Rights y Record Rules.
+10. Pruebas automatizadas.
+
+Para cada concepto, identifica su equivalente en el proyecto cuando exista.
+
+Quiero comprender cómo se implementan realmente estas funcionalidades en nuestra empresa, no solamente recibir ejemplos genéricos.
+
+No modifiques ningún archivo.
+
+
+
+Otro Prompt inicial:
+
+# Investigación técnica: gestión de dotaciones en Odoo 19
+
+Estoy realizando una investigación sobre cómo se gestiona actualmente el proceso de dotaciones dentro del ERP de la empresa.
+
+Mi objetivo es comprender la implementación existente antes de proponer modificaciones o desarrollar nuevas funcionalidades.
+
+## Instrucciones
+
+Trabaja exclusivamente en modo de investigación y lectura.
+
+NO modifiques archivos.
+NO crees módulos.
+NO ejecutes migraciones.
+NO alteres configuraciones.
+NO realices operaciones de escritura sobre la base de datos.
+
+## 1. Exploración de módulos
+
+Identifica los módulos estándar y personalizados que podrían estar relacionados con la gestión de dotaciones.
+
+Presta especial atención a:
+- Inventario (`stock`).
+- Empleados (`hr`).
+- Productos (`product`).
+- Compras (`purchase`).
+
+## 2. Exploración de código
+
+Identifica:
+- Archivos relevantes.
+- Modelos de Odoo involucrados.
+- Campos importantes.
+- Relaciones entre modelos.
+- Métodos que intervienen en los procesos.
+- Vistas XML relacionadas.
+- Acciones y menús disponibles.
+
+## 3. Funcionamiento actual
+
+Explica cómo se registra actualmente una posible entrega de productos a un empleado.
+
+Si no existe una relación directa entre inventario y empleados, indícalo.
+
+## 4. Personalizaciones
+
+Identifica si existen desarrollos propios de la empresa relacionados con:
+- Entregas a empleados.
+- Asignaciones de productos.
+- Dotaciones.
+- Control de inventario.
+- Historial de movimientos.
+
+## 5. Informe
+
+Presenta los resultados en una tabla con:
+
+| Elemento | Identificación técnica | Ubicación en código | Función |
+
+Después, describe el flujo actual del proceso y señala qué aspectos todavía no pueden confirmarse.
+
+Distingue siempre entre funcionalidades estándar de Odoo 19 y personalizaciones de la empresa.
+
+No propongas todavía una implementación. Primero necesito conocer la arquitectura existente.
+
+
